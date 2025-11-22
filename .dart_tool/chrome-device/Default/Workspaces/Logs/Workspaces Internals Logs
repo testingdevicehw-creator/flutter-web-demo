@@ -1,0 +1,2 @@
+{"logTime": "1122/115219", {"lineNo":0,"logLevel":2,"message":"Migrate_Schedule: Spaceworks not enabled, ineligible for migration","source":"Workspace Migration","timestamp":"2025-11-22T11:52:19.933Z"}}
+{"logTime": "1122/120727", {"lineNo":0,"logLevel":2,"message":"WorkspaceManager: count of workspaces on close: 0","source":"Fluid Local Collaborator","timestamp":"2025-11-22T12:07:27.577Z"}}
